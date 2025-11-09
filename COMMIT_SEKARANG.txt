@@ -1,0 +1,45 @@
+CARA COMMIT KE REPOSITORY ANDA
+================================
+
+Repository: https://github.com/samuel060404-boop/sistem-prediksi-retensi-SAM.git
+
+CARA TERMUDAH: GITHUB DESKTOP
+------------------------------
+1. Download: https://desktop.github.com/
+2. Install GitHub Desktop
+3. Login dengan GitHub
+4. File → Clone repository
+5. URL: https://github.com/samuel060404-boop/sistem-prediksi-retensi-SAM.git
+6. Local path: C:\Users\nblin\Desktop\sistem untuk Skripsi\codingan
+7. Clone
+8. Copy semua file ke folder repository
+9. GitHub Desktop → Commit → Push
+
+CARA COMMAND LINE (GIT)
+-----------------------
+1. Install Git: https://git-scm.com/download/win
+2. Buka PowerShell di folder codingan:
+
+cd "C:\Users\nblin\Desktop\sistem untuk Skripsi\codingan"
+
+git init
+git add .
+git commit -m "Initial commit - Sistem Prediksi Retensi Pelanggan"
+git remote add origin https://github.com/samuel060404-boop/sistem-prediksi-retensi-SAM.git
+git branch -M main
+git push -u origin main
+
+3. Jika diminta username/password:
+   - Username: samuel060404-boop
+   - Password: Gunakan Personal Access Token
+
+CARA BUAT TOKEN:
+1. GitHub → Settings → Developer settings
+2. Personal access tokens → Tokens (classic)
+3. Generate new token (classic)
+4. Centang "repo"
+5. Generate token
+6. Copy token (gunakan sebagai password)
+
+SELESAI!
+

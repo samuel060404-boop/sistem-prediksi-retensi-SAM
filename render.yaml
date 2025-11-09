@@ -1,0 +1,15 @@
+# Render Blueprint untuk auto-deploy
+services:
+  - type: web
+    name: customer-retention-prediction
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "False"
+      - key: PORT
+        value: 10000
+

@@ -1,0 +1,51 @@
+CARA PUSH FILE KE REPOSITORY ANDA
+==================================
+
+Repository: https://github.com/samuel060404-boop/sistem-prediksi-retensi-SAM
+
+LANGKAH 1: INSTALL GIT (Jika Belum Ada)
+----------------------------------------
+1. Download: https://git-scm.com/download/win
+2. Install Git
+3. Restart PowerShell/Command Prompt
+
+LANGKAH 2: BUKA POWERSHELL DI FOLDER CODINGAN
+---------------------------------------------
+Buka PowerShell di folder:
+C:\Users\nblin\Desktop\sistem untuk Skripsi\codingan
+
+LANGKAH 3: SETUP GIT (Hanya Sekali)
+-----------------------------------
+git config --global user.name "samuel060404-boop"
+git config --global user.email "email@example.com"
+
+Ganti email@example.com dengan email GitHub Anda
+
+LANGKAH 4: INISIALISASI DAN PUSH
+---------------------------------
+git init
+git add .
+git commit -m "Initial commit - Sistem Prediksi Retensi Pelanggan"
+git branch -M main
+git remote add origin https://github.com/samuel060404-boop/sistem-prediksi-retensi-SAM.git
+git push -u origin main
+
+LANGKAH 5: AUTHENTICATION
+--------------------------
+Jika diminta username/password:
+- Username: samuel060404-boop
+- Password: Gunakan Personal Access Token (bukan password GitHub)
+
+CARA BUAT TOKEN:
+1. GitHub → Settings → Developer settings
+2. Personal access tokens → Tokens (classic)
+3. Generate new token (classic)
+4. Note: "Sistem Prediksi Retensi"
+5. Centang "repo" (semua)
+6. Generate token
+7. Copy token (gunakan sebagai password)
+
+SELESAI!
+--------
+File Anda akan muncul di GitHub!
+

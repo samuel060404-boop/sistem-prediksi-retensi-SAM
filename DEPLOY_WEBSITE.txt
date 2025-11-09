@@ -1,0 +1,65 @@
+CARA DEPLOY WEBSITE - QUICK GUIDE
+==================================
+
+Setelah commit ke GitHub, deploy ke Render.com:
+
+LANGKAH 1: BUKA RENDER.COM
+---------------------------
+1. Buka: https://render.com
+2. Sign up dengan GitHub
+3. Authorize GitHub
+
+LANGKAH 2: DEPLOY WEB SERVICE
+------------------------------
+1. Klik "New +" → "Web Service"
+2. Connect repository: sistem-prediksi-retensi-SAM
+3. Klik "Connect"
+
+LANGKAH 3: KONFIGURASI
+----------------------
+- Name: sistem-prediksi-retensi
+- Environment: Python 3
+- Region: Singapore
+- Branch: main
+- Root Directory: codingan (atau kosongkan jika root)
+- Build Command: pip install -r requirements.txt
+- Start Command: gunicorn app:app
+- Plan: Free
+
+LANGKAH 4: CREATE & TUNGGU
+--------------------------
+1. Klik "Create Web Service"
+2. Tunggu 5-10 menit sampai "Live"
+3. Dapat URL: https://your-app.onrender.com
+
+LANGKAH 5: TEST
+---------------
+1. Buka URL di browser
+2. Test prediksi
+3. Test dari smartphone
+
+SELESAI!
+--------
+Website bisa diakses dari perangkat manapun!
+
+ALTERNATIF: RAILWAY.APP
+-----------------------
+1. Buka: https://railway.app
+2. Sign up dengan GitHub
+3. New Project → Deploy from GitHub repo
+4. Pilih repository
+5. Deploy otomatis
+
+TROUBLESHOOTING
+---------------
+Error "Model tidak ditemukan":
+- Pastikan folder models/ di-commit ke GitHub
+
+Error "Module not found":
+- Pastikan requirements.txt lengkap
+- Pastikan gunicorn ada di requirements.txt
+
+Aplikasi sleep:
+- Render free tier sleep setelah 15 menit idle
+- Pertama kali akses butuh waktu wake up (30-60 detik)
+

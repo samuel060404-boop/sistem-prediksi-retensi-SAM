@@ -1,0 +1,69 @@
+CARA COMMIT KE GITHUB - QUICK GUIDE
+====================================
+
+LANGKAH 1: INSTALL GIT
+----------------------
+1. Download: https://git-scm.com/download/win
+2. Install Git
+3. Buka PowerShell/Command Prompt
+
+LANGKAH 2: BUAT REPOSITORY DI GITHUB
+------------------------------------
+1. Buka github.com
+2. Login/Sign up
+3. Klik "+" → "New repository"
+4. Isi nama repository
+5. Pilih Public
+6. Jangan centang apapun
+7. Klik "Create repository"
+8. Copy URL repository
+
+LANGKAH 3: COMMIT FILE
+----------------------
+Buka PowerShell di folder codingan:
+
+cd "C:\Users\nblin\Desktop\sistem untuk Skripsi\codingan"
+
+git init
+git add .
+git commit -m "Initial commit - Customer Retention Prediction System"
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPO-NAME.git
+git push -u origin main
+
+GANTI:
+- USERNAME = username GitHub Anda
+- REPO-NAME = nama repository yang dibuat
+
+CONTOH:
+git remote add origin https://github.com/john/customer-retention-prediction.git
+
+LANGKAH 4: AUTHENTICATION
+-------------------------
+Jika diminta username/password:
+- Username: username GitHub Anda
+- Password: Gunakan Personal Access Token (bukan password GitHub)
+
+Cara buat token:
+1. GitHub → Settings → Developer settings
+2. Personal access tokens → Tokens (classic)
+3. Generate new token (classic)
+4. Centang "repo"
+5. Generate token
+6. Copy token (gunakan sebagai password)
+
+ALTERNATIF: GITHUB DESKTOP
+---------------------------
+Lebih mudah, tidak perlu command line:
+1. Download: https://desktop.github.com/
+2. Install GitHub Desktop
+3. Login dengan GitHub
+4. File → Add Local Repository
+5. Pilih folder codingan
+6. Publish repository
+7. Commit dan Push
+
+SELESAI!
+--------
+File Anda sudah ada di GitHub!
+
